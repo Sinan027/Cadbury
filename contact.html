@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us</title>
+
+  <!-- (REQUIRED for navbar/offcanvas) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="cadbury.css">
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark cad-nav">
+    <div class="container">
+
+      <a href="index.html" class="navbar-brand">
+        <img src="/image/cadbury.svg" alt="Cadbury" class="cad-logo">
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">Menu</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body d-lg-flex justify-content-between align-items-center gap-4">
+
+          <ul class="navbar-nav cad-links">
+            <!-- ABOUT -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="index.html" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                ABOUT
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="ourstory.html">Our Story</a></li>
+              </ul>
+            </li>
+
+            <!-- EXPLORE -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                EXPLORE
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="explore.html">Explore</a></li>
+              </ul>
+            </li>
+
+            <!-- PRODUCTS -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                PRODUCTS
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="products.html">Products</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="https://www.cadbury.co.uk/recipes/">RECIPES</a></li>
+            <li class="nav-item"><a class="nav-link" href="https://www.cadbury.co.uk/gifting/">GIFTING</a></li>
+          </ul>
+
+          
+          <button class="cad-searchBtn" type="button">
+            <i class="bi bi-search"></i> <span>Search</span>
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <main class="contact-hero">
+    <div class="contact-content">
+      <h1>CONTACT US</h1>
+
+      <p>
+        Check our <a href="#" class="link">FAQs</a> page for answers to common questions.
+        If you can't find what you're looking for, our
+        <a href="#" class="link">Virtual Assistant</a> is available 24/7, 365 days a year.
+        If you still need assistance, please don't hesitate to get in touch.
+        Our team is standing by and ready to help.
+      </p>
+    </div>
+  </main>
+<!-- SEARCH OVERLAY -->
+<div class="cad-search" id="searchOverlay" aria-hidden="true">
+  <div class="cad-search__top">
+    <img src="/image/cadbury.svg" alt="Cadbury" class="cad-search__logo">
+
+    <div class="cad-search__inputWrap">
+      <i class="bi bi-search"></i>
+      <input id="cadSearchInput" type="text" placeholder="Search" />
+    </div>
+
+    <button class="cad-search__close" type="button" data-search-close aria-label="Close">✕</button>
+    <button class="cad-search__cancel" type="button" data-search-close>CANCEL</button>
+  </div>
+
+  <div class="cad-search__content">
+    <h3>POPULAR SEARCHES</h3>
+    <ul>
+      <li><a href="#">Dairy Milk</a></li>
+      <li><a href="#">Easter Egg</a></li>
+      <li><a href="#">Cadbury Twirl</a></li>
+      <li><a href="#">Caramilk</a></li>
+    </ul>
+  </div>
+</div>
+
+
+  <!-- CARDS -->
+  <section class="contact-cards">
+    <div class="contact-cards__wrap">
+
+      <p class="contact-cards__text">
+        If you have any queries, click on the relevant category link below and we'll
+        take you to a page with details on how to get in touch.
+      </p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">Cadbury</div>
+          <h3>GENERAL<br>ENQUIRIES</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">🍫</div>
+          <h3>CHOCOLATE<br>&amp; BISCUITS</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">🎂</div>
+          <h3>CAKES</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">🍦</div>
+          <h3>ICE CREAM</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">🥤</div>
+          <h3>CHILLED<br>DESSERTS</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">Gifts</div>
+          <h3>CADBURY<br>GIFTS<br>DIRECT</h3>
+        </a>
+
+        <a class="contact-card" href="#">
+          <div class="contact-card__icon">World</div>
+          <h3>CADBURY<br>WORLD</h3>
+        </a>
+
+        <a class="contact-card is-active" href="#">
+          <div class="contact-card__icon">📰</div>
+          <h3>PRESS<br>ENQUIRIES</h3>
+        </a>
+      </div>
+
+    </div>
+  </section>
+<section class="cadbury-stories">
+            <h2>@CADBURYUK STORIES</h2>
+
+            <p class="stories-text">
+                We love it when you share a Cadbury moment!<br>
+                Follow us on Instagram to share your Cadbury stories<br>
+                and see what we're up to!
+            </p>
+
+            <!-- SOCIAL ICONS -->
+            <div class="stories-social">
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-tiktok"></i>
+            </div>
+
+            <!-- STORY GRID -->
+            <div class="stories-grid">
+                <img src="/image/story.webp" alt="">
+                <img src="/image/story1.jpg" alt="">
+                <img src="/image/story2.webp" alt="">
+                <img src="/image/story3.webp" alt="">
+                <img src="/image/story4.webp" alt="">
+            </div>
+        </section>
+
+        <!-- CARDS -->
+        <section class="visit-section">
+            <div class="visit-container">
+                <h2 class="visit-title">WHY NOT VISIT</h2>
+
+                <div class="visit-grid">
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/world.webp" alt="Cadbury World">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY<br>WORLD</span>
+                        </div>
+                    </a>
+
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/foundation.webp" alt="Cadbury Foundation">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY<br>FOUNDATION</span>
+                        </div>
+                    </a>
+
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/direct.webp" alt="Cadbury Gifts Direct">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY GIFTS<br>DIRECT</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer-image">
+
+            <img src="https://images.ctfassets.net/pmzhtobns06n/FylNgIq5k8uYLgdPsRNC3/3c0ea805edc1dd9f120caabbfbf49341/Cadbury_MilkPourMaster-compressed.png"
+                alt="Cadbury Dairy Milk milk pour" loading="lazy" />
+        </div>
+
+
+        <footer class="cad-footer">
+            <div class="cad-footer__top">
+                <div class="cad-footer__container">
+                    <div class="cad-footer__brand">
+                        <img src="/image/Mondelez_Logo_White.svg" alt="Mondelez International">
+                    </div>
+
+                    <!-- Social Links -->
+
+                    <ul class="social-links cad-footer__social">
+                        <li>
+                            <a href="https://www.facebook.com/CadburyUK/" target="_blank"
+                                aria-label="Cadbury on Facebook">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/JZ2DrEB2dzVa54lm84S9J/09b5d6efef8bb4ebd95c2bef08f5cdb2/Social_Facebook.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/cadburyuk/" target="_blank"
+                                aria-label="Cadbury on Instagram">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/5GAnl5vMpeeMZdhWqvbljQ/2e17077ee5f7d4cf39518eabb7eb48b3/Social_Instagram.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.tiktok.com/@cadburyuk" target="_blank" aria-label="Cadbury on TikTok">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/57FipyJjLjAlnu0s8PUzdw/18e9b38e9f00388131efa272442ff21f/Social_Tiktok.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cad-footer__line">
+
+            <div class="cad-footer__bottom">
+                <div class="cad-footer__container cad-footer__bottomRow">
+                    <p class="cad-footer__copy">© 2026 Mondelez United Kingdom</p>
+
+                    <nav class="cad-footer__links" aria-label="Footer links">
+                        <a href="#">TERMS OF USE</a>
+                        <a href="#">PRIVACY NOTICE</a>
+                        <a href="#">COOKIE NOTICE</a>
+                        <a href="#">ACCESSIBILITY</a>
+                        <a href="#">T&Cs</a>
+                        <a href="#">MODERN SLAVERY STATEMENT</a>
+                        <a href="contact.html">CONTACT US</a>
+                    </nav>
+                </div>
+            </div>
+        </footer>
+        <script>
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  // 1) SEARCH OVERLAY OPEN/CLOSE
+
+  const overlay = document.getElementById("searchOverlay");
+  const input = document.getElementById("cadSearchInput");
+  const openBtn = document.querySelector(".cad-searchBtn");
+  const closeBtns = document.querySelectorAll("[data-search-close]");
+
+  function lockScroll() {
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+  }
+
+  function unlockScroll() {
+    document.documentElement.style.overflow = "";
+    document.body.style.overflow = "";
+  }
+
+  function openSearch() {
+    if (!overlay) return;
+    overlay.classList.add("is-open");
+    overlay.setAttribute("aria-hidden", "false");
+    lockScroll();
+    setTimeout(() => input && input.focus(), 60);
+  }
+
+  function closeSearch() {
+    if (!overlay) return;
+    overlay.classList.remove("is-open");
+    overlay.setAttribute("aria-hidden", "true");
+    unlockScroll();
+  }
+
+  if (openBtn) openBtn.addEventListener("click", openSearch);
+
+  closeBtns.forEach((btn) => btn.addEventListener("click", closeSearch));
+
+  // click outside close
+  if (overlay) {
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) closeSearch();
+    });
+  }
+
+  // ESC close
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && overlay?.classList.contains("is-open")) {
+      closeSearch();
+    }
+  });
+
+  // search enter demo
+  if (input) {
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        const q = input.value.trim();
+        if (!q) return;
+        alert("You searched: " + q); 
+        closeSearch();
+      }
+    });
+  }
+
+  //  AUTO CLOSE OFFCANVAS 
+
+  const offcanvasEl = document.getElementById("offcanvasNavbar");
+
+  if (offcanvasEl && window.bootstrap?.Offcanvas) {
+    const offcanvas = bootstrap.Offcanvas.getOrCreateInstance(offcanvasEl);
+
+    offcanvasEl.addEventListener("click", (e) => {
+      const link = e.target.closest("a.nav-link, a.dropdown-item");
+      if (!link) return;
+
+      // don't close if dropdown toggle clicked
+      if (link.classList.contains("dropdown-toggle")) return;
+
+      offcanvas.hide();
+    });
+  }
+
+  // 3) ACTIVE NAV LINK (CURRENT PAGE)
+
+  const currentFile = (location.pathname.split("/").pop() || "").toLowerCase();
+  const links = document.querySelectorAll(".cad-links a");
+
+  links.forEach((a) => {
+    const href = (a.getAttribute("href") || "").toLowerCase();
+
+    // skip external links
+    if (!href || href.startsWith("http")) return;
+
+    const file = href.split("#")[0].split("/").pop();
+
+    if (file && file === currentFile) {
+      a.classList.add("active");
+
+      // if dropdown item, also highlight parent dropdown toggle
+      const dropdown = a.closest(".dropdown");
+      if (dropdown) {
+        const toggle = dropdown.querySelector(".nav-link.dropdown-toggle");
+        if (toggle) toggle.classList.add("active");
+      }
+    }
+  });
+
+  // 4) CONTACT CARD ACTIVE TOGGLE
+
+  const cards = document.querySelectorAll(".contact-card");
+
+  cards.forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (card.getAttribute("href") === "#") e.preventDefault();
+
+      cards.forEach((c) => c.classList.remove("is-active"));
+      card.classList.add("is-active");
+    });
+  });
+});
+
+
+        </script>
+  <!-- Bootstrap JS (REQUIRED for dropdown + offcanvas) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

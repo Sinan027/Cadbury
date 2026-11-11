@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Story</title>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="cadbury.css">
+  <link rel="stylesheet" href="ourstory.css" />
+</head>
+
+<body>
+
+  <!--  (VIDEO BG) -->
+  <header class="story-hero">
+
+    <!-- VIDEO BACKGROUND -->
+    <div class="story-bg">
+      <video class="story-video" autoplay muted loop playsinline>
+        <source src="/image/Purple_wave_Desktop_Hero_1440x300.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- DARK OVERLAY -->
+    <div class="story-overlay"></div>
+
+    <!-- NAV -->
+    <nav class="story-nav" aria-label="Primary navigation">
+      <div class="story-container">
+
+        <a class="story-brand" href="index.html">
+          <img class="story-logo" src="/image/cadbury.svg" alt="Cadbury">
+        </a>
+
+        <!-- LINKS -->
+        <ul class="story-menu">
+          <li><a class="story-link active" href="index.html">ABOUT <i class="bi bi-chevron-down"></i></a></li>
+          <li><a class="story-link" href="explore.html">EXPLORE <i class="bi bi-chevron-down"></i></a></li>
+          <li><a class="story-link" href="products.html">PRODUCTS <i class="bi bi-chevron-down"></i></a></li>
+          <li><a class="story-link" href="https://www.cadbury.co.uk/recipes/">RECIPES</a></li>
+          <li><a class="story-link" href="https://www.cadbury.co.uk/gifting/">GIFTING</a></li>
+        </ul>
+
+        <!-- RIGHT ACTIONS -->
+        <div class="story-actions">
+          <button class="story-searchBtn" type="button" id="openSearch">
+            <i class="bi bi-search"></i><span>Search</span>
+          </button>
+
+          <!--MENU BUTTON -->
+          <button class="story-burger" type="button" id="openMenu" aria-label="Open menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- HERO TEXT -->
+    <div class="story-heroContent">
+      <h1 class="story-title">OUR STORY</h1>
+      <p class="story-subtitle">
+        From a grocery shop, to a factory, to the Cadbury we know today
+      </p>
+    </div>
+
+  </header>
+
+  <!-- SECTION 1 -->
+  <section class="glass-section">
+    <div class="glass-container">
+
+      <div class="glass-text">
+        <h2>CADBURY – THE ‘GLASS AND<br>A HALF’ COMPANY</h2>
+        <span class="glass-line"></span>
+
+        <p>
+          From a grocery shop, to a factory, to the Cadbury we know today. This is the story of a father and two sons,
+          and how their generosity inspired generations to come. They poured a ‘glass and a half’ into their Dairy Milk
+          - and into their workers and communities, too. At Cadbury, people always have been, and will be, at the heart
+          of everything we do.
+        </p>
+      </div>
+
+      <div class="glass-illustration">
+        <img src="/image/Cadbury_MilkPourMaster-compressed.png" alt="Glass and a Half illustration">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="bullstreet-section">
+    <div class="bullstreet-container">
+
+      <div class="bullstreet-art">
+        <img src="/image/story6.webp" alt="John Cadbury Illustration">
+        <span class="bull-dot bull-dot--gold"></span>
+        <span class="bull-dot bull-dot--purple"></span>
+      </div>
+
+      <div class="bullstreet-content">
+        <h2>BULL STREET, WHERE IT ALL BEGAN</h2>
+        <span class="bull-line"></span>
+
+        <p>
+
+          In 1824, John Cadbury opened a grocer's shop in Bull Street, Birmingham. Amongst groceries, he sold cocoa and
+          drinking chocolate - which he prepared himself using a mortar and pestle. And it became very popular.
+
+<br>
+          So, in 1831, John bought a warehouse nearby and started manufacturing, with help from his sons George and
+          Richard Cadbury. Soon after, in 1847, they moved to a larger factory in Bridge Street.
+        </p>
+
+        <p>
+          After becoming unwell, John retired from the business in 1861 and Richard and George took over - George in
+          charge of production and Richard, sales. Business was tough, and George was heard saying, “If the business
+          ever makes a profit of a thousand pounds a year, I’d retire a happy man”.
+
+<br>
+          The turning point came when the brothers invested in a brand new way to process cocoa…
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="story-block story-block--cocoa">
+    <div class="story-wrap">
+
+      <div class="story-text">
+        <h2 class="story-h2">CADBURY BEGINS MAKING<br>100% PURE COCOA</h2>
+        <span class="story-gold-dash"></span>
+
+        <p>
+          Cocoa, at that time, was made with lots of cocoa butter. The butter had such a horrible taste that starches
+          were added, to disguise its taste and texture.
+
+<br>
+          Then George Cadbury heard about an innovative cocoa press being used by Dutch manufacturer van Houten. The
+          press squeezed out so much cocoa butter from the beans, they didn’t need to add any starches.
+        </p>
+
+        <p class="story-strong">
+          By using the cocoa press, George and Richard found they were able to make their cocoa 100% pure. It’s hard to
+          believe, but other chocolate makers were bulking out their cocoa with animal fat, red lead and brick dust.
+
+<br>
+          Instead, the brothers concentrated on making totally unadulterated cocoa, and in 1866, they launched Cadbury
+          Cocoa Essence, advertised as ’Absolutely Pure, Therefore Best’.
+        </p>
+      </div>
+
+      <div class="story-art">
+        <img class="story-poster" src="/image/story7.webp" alt="Cadbury Cocoa Poster">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-top">
+      <img class="search-logo" src="/image/cadbury.svg" alt="Cadbury">
+
+      <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <button class="search-close" id="closeSearch" aria-label="Close">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <button class="search-cancel" id="cancelSearch" type="button">CANCEL</button>
+    </div>
+
+    <div class="search-body">
+      <h3>POPULAR SEARCHES</h3>
+      <a href="#">Dairy Milk</a>
+      <a href="#">Easter Egg</a>
+      <a href="#">Cadbury Twirl</a>
+      <a href="#">Caramilk</a>
+    </div>
+  </div>
+
+  <!-- MENU OVERLAY -->
+  <div class="m-menu" id="mobileMenu" aria-hidden="true">
+    <div class="m-top">
+      <img src="/image/cadbury.svg" class="m-logo" alt="Cadbury">
+      <button class="m-close" id="closeMenu" aria-label="Close">✕</button>
+    </div>
+
+    <div class="m-search" id="openSearchMobile">
+      <i class="bi bi-search"></i>
+      <span>Search</span>
+    </div>
+
+    <nav class="m-links" aria-label="Mobile navigation">
+      <a href="ourstory.html">ABOUT <span>›</span></a>
+      <a href="explore.html">EXPLORE <span>›</span></a>
+      <a href="products.html">PRODUCTS <span>›</span></a>
+      <a href="https://www.cadbury.co.uk/recipes/">RECIPES</a>
+      <a href="https://www.cadbury.co.uk/gifting/">GIFTING</a>
+    </nav>
+  </div>
+
+  <script>
+
+    const overlay = document.getElementById("searchOverlay");
+    const openBtn = document.getElementById("openSearch");
+    const closeBtn = document.getElementById("closeSearch");
+    const cancelBtn = document.getElementById("cancelSearch");
+
+    function openSearch() {
+      overlay.classList.add("show");
+      overlay.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeSearch() {
+      overlay.classList.remove("show");
+      overlay.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    openBtn.addEventListener("click", openSearch);
+    closeBtn.addEventListener("click", closeSearch);
+    cancelBtn.addEventListener("click", closeSearch);
+    overlay.addEventListener("click", (e) => { if (e.target === overlay) closeSearch(); });
+
+    // MOBILE MENU
+    const mobileMenu = document.getElementById("mobileMenu");
+    const openMenu = document.getElementById("openMenu");
+    const closeMenu = document.getElementById("closeMenu");
+    const openSearchMobile = document.getElementById("openSearchMobile");
+
+    function openMobileMenu() {
+      mobileMenu.classList.add("show");
+      mobileMenu.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeMobileMenu() {
+      mobileMenu.classList.remove("show");
+      mobileMenu.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    openMenu.addEventListener("click", openMobileMenu);
+    closeMenu.addEventListener("click", closeMobileMenu);
+
+    openSearchMobile.addEventListener("click", () => {
+      closeMobileMenu();
+      openSearch();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeMobileMenu();
+        closeSearch();
+      }
+    });
+  </script>
+  <section class="cadbury-stories">
+    <h2>@CADBURYUK STORIES</h2>
+
+    <p class="stories-text">
+      We love it when you share a Cadbury moment!<br>
+      Follow us on Instagram to share your Cadbury stories<br>
+      and see what we're up to!
+    </p>
+
+    <!-- SOCIAL ICONS -->
+    <div class="stories-social">
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-tiktok"></i>
+    </div>
+
+    <!-- STORY GRID -->
+    <div class="stories-grid">
+      <img src="/image/story.webp" alt="">
+      <img src="/image/story1.jpg" alt="">
+      <img src="/image/story2.webp" alt="">
+      <img src="/image/story3.webp" alt="">
+      <img src="/image/story4.webp" alt="">
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <section class="visit-section">
+    <div class="visit-container">
+      <h2 class="visit-title">WHY NOT VISIT</h2>
+
+      <div class="visit-grid">
+        <a class="visit-card" href="#">
+          <div class="visit-img">
+            <img src="/image/world.webp" alt="Cadbury World">
+          </div>
+          <div class="visit-label">
+            <span>CADBURY<br>WORLD</span>
+          </div>
+        </a>
+
+        <a class="visit-card" href="#">
+          <div class="visit-img">
+            <img src="/image/foundation.webp" alt="Cadbury Foundation">
+          </div>
+          <div class="visit-label">
+            <span>CADBURY<br>FOUNDATION</span>
+          </div>
+        </a>
+
+        <a class="visit-card" href="#">
+          <div class="visit-img">
+            <img src="/image/direct.webp" alt="Cadbury Gifts Direct">
+          </div>
+          <div class="visit-label">
+            <span>CADBURY GIFTS<br>DIRECT</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-image">
+
+    <img
+      src="https://images.ctfassets.net/pmzhtobns06n/FylNgIq5k8uYLgdPsRNC3/3c0ea805edc1dd9f120caabbfbf49341/Cadbury_MilkPourMaster-compressed.png"
+      alt="Cadbury Dairy Milk milk pour" loading="lazy" />
+  </div>
+
+
+  <footer class="cad-footer">
+    <div class="cad-footer__top">
+      <div class="cad-footer__container">
+        <div class="cad-footer__brand">
+          <img src="/image/Mondelez_Logo_White.svg" alt="Mondelez International">
+        </div>
+
+        <!-- Social Links -->
+
+        <ul class="social-links cad-footer__social">
+          <li>
+            <a href="https://www.facebook.com/CadburyUK/" target="_blank" aria-label="Cadbury on Facebook">
+              <img
+                src="https://images.ctfassets.net/pmzhtobns06n/JZ2DrEB2dzVa54lm84S9J/09b5d6efef8bb4ebd95c2bef08f5cdb2/Social_Facebook.svg"
+                alt="">
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/cadburyuk/" target="_blank" aria-label="Cadbury on Instagram">
+              <img
+                src="https://images.ctfassets.net/pmzhtobns06n/5GAnl5vMpeeMZdhWqvbljQ/2e17077ee5f7d4cf39518eabb7eb48b3/Social_Instagram.svg"
+                alt="">
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@cadburyuk" target="_blank" aria-label="Cadbury on TikTok">
+              <img
+                src="https://images.ctfassets.net/pmzhtobns06n/57FipyJjLjAlnu0s8PUzdw/18e9b38e9f00388131efa272442ff21f/Social_Tiktok.svg"
+                alt="">
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="cad-footer__line">
+
+    <div class="cad-footer__bottom">
+      <div class="cad-footer__container cad-footer__bottomRow">
+        <p class="cad-footer__copy">© 2026 Mondelez United Kingdom</p>
+
+        <nav class="cad-footer__links" aria-label="Footer links">
+          <a href="#">TERMS OF USE</a>
+          <a href="#">PRIVACY NOTICE</a>
+          <a href="#">COOKIE NOTICE</a>
+          <a href="#">ACCESSIBILITY</a>
+          <a href="#">T&Cs</a>
+          <a href="#">MODERN SLAVERY STATEMENT</a>
+          <a href="contact.html">CONTACT US</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

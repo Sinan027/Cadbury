@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadbury Newsletter Sign Up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="cadbury.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="/image/cadbury.svg" alt="Cadbury" class="logo">
+      </a>
+
+      <!-- Desktop links -->
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">ABOUT <i class="bi bi-chevron-down"></i></a>
+        <a href="explore.html">EXPLORE <i class="bi bi-chevron-down"></i></a>
+        <a href="products.html">PRODUCTS <i class="bi bi-chevron-down"></i></a>
+        <a href="https://www.cadbury.co.uk/recipes">RECIPES</a>
+        <a href="https://www.cadbury.co.uk/gifting">GIFTING</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-search" type="button">
+          <i class="bi bi-search"></i><span>Search</span>
+        </button>
+
+      
+        <button class="nav-burger" type="button" id="openMenu" aria-label="Open menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!--  MENU -->
+  <div class="m-menu" id="mobileMenu" aria-hidden="true">
+    <div class="m-top">
+      <img src="/image/cadbury.svg" class="m-logo" alt="Cadbury">
+      <button class="m-close" id="closeMenu" aria-label="Close">✕</button>
+    </div>
+
+    <div class="m-search">
+      <i class="bi bi-search"></i>
+      <span>Search</span>
+    </div>
+
+    <nav class="m-links" aria-label="Mobile navigation">
+      <a href="ourstory.html">ABOUT <span>›</span></a>
+      <a href="explore.html">EXPLORE <span>›</span></a>
+      <a href="products.html">PRODUCTS <span>›</span></a>
+      <a href="recipes.html">RECIPES</a>
+      <a href="gifting.html">GIFTING</a>
+    </nav>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <header class="signup-hero">
+    <div class="signup-hero__overlay"></div>
+
+    <div class="signup-hero__content">
+      <h1>NEWSLETTER SIGN<br>UP</h1>
+      <p>
+        If you would like to receive future news, competitions and offers<br>
+        from Cadbury UK by email, please fill in the details below.
+      </p>
+    </div>
+  </header>
+
+  <!-- SIGNUP BACKGROUND SECTION -->
+  <section class="signup-bg">
+    <div class="signup-bg__overlay"></div>
+
+    <div class="signup-card">
+      <h2>Create Account</h2>
+      <p>Sign up to receive Cadbury news & offers 🍫</p>
+
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required>
+        </div>
+
+        <button class="signup-btn" type="submit">SIGN UP</button>
+      </form>
+
+      <div class="login-text">
+        Already have an account? <a href="index.html">Login</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUR SECTIONS BELOW (unchanged) -->
+  <section class="cadbury-stories">
+    <h2>@CADBURYUK STORIES</h2>
+    <p class="stories-text">
+      We love it when you share a Cadbury moment!<br>
+      Follow us on Instagram to share your Cadbury stories<br>
+      and see what we're up to!
+    </p>
+
+    <div class="stories-social">
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-tiktok"></i>
+    </div>
+
+    <div class="stories-grid">
+      <img src="/image/story.webp" alt="">
+      <img src="/image/story1.jpg" alt="">
+      <img src="/image/story2.webp" alt="">
+      <img src="/image/story3.webp" alt="">
+      <img src="/image/story4.webp" alt="">
+    </div>
+  </section>
+
+  <section class="visit-section">
+    <div class="visit-container">
+      <h2 class="visit-title">WHY NOT VISIT</h2>
+
+      <div class="visit-grid">
+        <a class="visit-card" href="#">
+          <div class="visit-img"><img src="/image/world.webp" alt="Cadbury World"></div>
+          <div class="visit-label"><span>CADBURY<br>WORLD</span></div>
+        </a>
+
+        <a class="visit-card" href="#">
+          <div class="visit-img"><img src="/image/foundation.webp" alt="Cadbury Foundation"></div>
+          <div class="visit-label"><span>CADBURY<br>FOUNDATION</span></div>
+        </a>
+
+        <a class="visit-card" href="#">
+          <div class="visit-img"><img src="/image/direct.webp" alt="Cadbury Gifts Direct"></div>
+          <div class="visit-label"><span>CADBURY GIFTS<br>DIRECT</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-image">
+    <img src="https://images.ctfassets.net/pmzhtobns06n/FylNgIq5k8uYLgdPsRNC3/3c0ea805edc1dd9f120caabbfbf49341/Cadbury_MilkPourMaster-compressed.png"
+      alt="Cadbury Dairy Milk milk pour" loading="lazy">
+  </div>
+
+  
+  <footer class="cad-footer">
+            <div class="cad-footer__top">
+                <div class="cad-footer__container">
+                    <div class="cad-footer__brand">
+                        <img src="/image/Mondelez_Logo_White.svg" alt="Mondelez International">
+                    </div>
+
+                    <!-- Social Links -->
+
+                    <ul class="social-links cad-footer__social">
+                        <li>
+                            <a href="https://www.facebook.com/CadburyUK/" target="_blank"
+                                aria-label="Cadbury on Facebook">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/JZ2DrEB2dzVa54lm84S9J/09b5d6efef8bb4ebd95c2bef08f5cdb2/Social_Facebook.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                          
+                            <a href="https://www.instagram.com/cadburyuk/" target="_blank"
+                                aria-label="Cadbury on Instagram">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/5GAnl5vMpeeMZdhWqvbljQ/2e17077ee5f7d4cf39518eabb7eb48b3/Social_Instagram.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.tiktok.com/@cadburyuk" target="_blank" aria-label="Cadbury on TikTok">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/57FipyJjLjAlnu0s8PUzdw/18e9b38e9f00388131efa272442ff21f/Social_Tiktok.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cad-footer__line">
+
+            <div class="cad-footer__bottom">
+                <div class="cad-footer__container cad-footer__bottomRow">
+                    <p class="cad-footer__copy">© 2026 Mondelez United Kingdom</p>
+
+                    <nav class="cad-footer__links" aria-label="Footer links">
+                        <a href="#">TERMS OF USE</a>
+                        <a href="#">PRIVACY NOTICE</a>
+                        <a href="#">COOKIE NOTICE</a>
+                        <a href="#">ACCESSIBILITY</a>
+                        <a href="#">T&Cs</a>
+                        <a href="#">MODERN SLAVERY STATEMENT</a>
+                        <a href="contact.html">CONTACT US</a>
+                    </nav>
+                </div>
+            </div>
+        </footer>
+        <script src="cadbury.js"></script>
+         <script src="signup.js"></script>
+
+
+
+</body>
+</html>

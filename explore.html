@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="cadbury.css">
+  <link rel="stylesheet" href="explore.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="explore-hero">
+    <img class="explore-hero__bg" src="/image/explore.webp" alt="">
+    <div class="explore-hero__overlay"></div>
+
+    <!-- NAV -->
+    <nav class="explore-nav">
+      <div class="explore-nav__wrap">
+
+        <a class="explore-brand" href="index.html">
+          <img class="explore-logo" src="/image/cadbury.svg" alt="Cadbury">
+        </a>
+
+        <!-- DESKTOP MENU -->
+        <ul class="explore-menu" aria-label="Primary">
+          <li class="has-dd">
+            <a href="index.html">ABOUT <i class="bi bi-chevron-down"></i></a>
+            <ul class="dd">
+              <li><a href="ourstory.html">Our Story</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dd active">
+            <a href="explore.html">EXPLORE <i class="bi bi-chevron-down"></i></a>
+            <ul class="dd">
+              <li><a href="explore.html">Competitions</a></li>
+              <li><a href="#promos">Promotions</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dd">
+            <a href="products.html">PRODUCTS <i class="bi bi-chevron-down"></i></a>
+            <ul class="dd">
+              <li><a href="products.html">All Products</a></li>
+            </ul>
+          </li>
+
+          <li><a href="https://www.cadbury.co.uk/recipes/">RECIPES</a></li>
+          <li><a href="https://www.cadbury.co.uk/gifting/">GIFTING</a></li>
+        </ul>
+
+        <!-- RIGHT ACTIONS -->
+        <div class="explore-actions">
+          <button class="explore-searchBtn" type="button" id="openSearch">
+            <i class="bi bi-search"></i><span>Search</span>
+          </button>
+
+          <!-- MOBILE BURGER -->
+          <button class="explore-burger" type="button" id="openMenu" aria-label="Open menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- HERO TEXT -->
+    <div class="explore-hero__content">
+      <h1>CADBURY COMPETITIONS<br>AND PROMOTIONS</h1>
+      <p>
+        Discover our live competitions and promotions. See how you can get involved and<br>
+        what you could win!
+      </p>
+    </div>
+  </header>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-top">
+      <img class="search-logo" src="/image/cadbury.svg" alt="Cadbury">
+
+      <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <button class="search-close" id="closeSearch" aria-label="Close">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <button class="search-cancel" id="cancelSearch" type="button">CANCEL</button>
+    </div>
+
+    <div class="search-body">
+      <h3>POPULAR SEARCHES</h3>
+      <a href="#">Dairy Milk</a>
+      <a href="#">Easter Egg</a>
+      <a href="#">Cadbury Twirl</a>
+      <a href="#">Caramilk</a>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div class="m-menu" id="mobileMenu" aria-hidden="true">
+    <div class="m-top">
+      <img src="/image/cadbury.svg" class="m-logo" alt="Cadbury">
+      <button class="m-close" id="closeMenu" aria-label="Close">✕</button>
+    </div>
+
+    <div class="m-search" id="openSearchMobile">
+      <i class="bi bi-search"></i>
+      <span>Search</span>
+    </div>
+
+    <nav class="m-links" aria-label="Mobile navigation">
+      <a href="index.html">ABOUT <span>›</span></a>
+      <a href="explore.html">EXPLORE <span>›</span></a>
+      <a href="products.html">PRODUCTS <span>›</span></a>
+      <a href="https://www.cadbury.co.uk/recipes/">RECIPES</a>
+      <a href="https://www.cadbury.co.uk/gifting/">GIFTING</a>
+    </nav>
+  </div>
+
+  <!-- PROMO -->
+  <section class="promo" id="promos">
+    <div class="promo-wrap">
+      <div class="promo-left">
+        <h2>FAMILY FUN DAYS ARE<br>BACK WITH MERLIN</h2>
+        <p>
+          The best things in life are shared. Especially when you visit the
+          UK's top theme parks and attractions! From rollercoasters to sea
+          creatures, with an incredible up to half price offer, who will you
+          take?
+        </p>
+        <a class="promo-btn" href="#">DISCOVER MORE</a>
+      </div>
+
+      <div class="promo-right">
+        <img src="/image/explore1.webp" alt="Merlin offer">
+      </div>
+    </div>
+  </section>
+
+  <!-- GIVEAWAY -->
+  <section class="giveaway">
+    <div class="giveaway-wrap">
+      <div class="giveaway-img">
+        <img src="/image/explore2.webp" alt="Cadbury Giveaway">
+      </div>
+
+      <div class="giveaway-content">
+        <h2>WIN CASH PRIZES TO<br>GIVEAWAY</h2>
+        <p>
+          A competition you can't win? Strange. A competition of 1000s of
+          cash prizes, you get to give away to anyone you like? Pretty great
+          actually.
+        </p>
+        <a href="#" class="giveaway-btn">ENTER NOW</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCOVER MORE -->
+  <section class="discover-more">
+    <div class="discover-more__container">
+      <h2 class="discover-more__title">DISCOVER MORE FROM CADBURY</h2>
+
+      <div class="discover-card">
+        <img class="discover-card__img" src="/image/explore3.webp" alt="Cadbury Chocolate Gifts">
+
+        <div class="discover-card__content">
+          <p class="discover-card__tag">GIFTING</p>
+
+          <h3 class="discover-card__heading">
+            CADBURY<br>
+            <span>CHOCOLATE GIFTS</span>
+          </h3>
+
+          <p class="discover-card__text">
+            For a birthday, retirement or anniversary, a love you<br>
+            or thank you... We have lots of chocolate gift ideas<br>
+            to help you say something special, right here.
+          </p>
+
+          <a href="#" class="gift-cta">EXPLORE GIFTS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="cadbury-stories">
+            <h2>@CADBURYUK STORIES</h2>
+
+            <p class="stories-text">
+                We love it when you share a Cadbury moment!<br>
+                Follow us on Instagram to share your Cadbury stories<br>
+                and see what we're up to!
+            </p>
+
+            <!-- SOCIAL ICONS -->
+            <div class="stories-social">
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-tiktok"></i>
+            </div>
+
+            <!-- STORY GRID -->
+            <div class="stories-grid">
+                <img src="/image/story.webp" alt="">
+                <img src="/image/story1.jpg" alt="">
+                <img src="/image/story2.webp" alt="">
+                <img src="/image/story3.webp" alt="">
+                <img src="/image/story4.webp" alt="">
+            </div>
+        </section>
+
+        <!-- CARDS -->
+        <section class="visit-section">
+            <div class="visit-container">
+                <h2 class="visit-title">WHY NOT VISIT</h2>
+
+                <div class="visit-grid">
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/world.webp" alt="Cadbury World">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY<br>WORLD</span>
+                        </div>
+                    </a>
+
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/foundation.webp" alt="Cadbury Foundation">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY<br>FOUNDATION</span>
+                        </div>
+                    </a>
+
+                    <a class="visit-card" href="#">
+                        <div class="visit-img">
+                            <img src="/image/direct.webp" alt="Cadbury Gifts Direct">
+                        </div>
+                        <div class="visit-label">
+                            <span>CADBURY GIFTS<br>DIRECT</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer-image">
+
+            <img src="https://images.ctfassets.net/pmzhtobns06n/FylNgIq5k8uYLgdPsRNC3/3c0ea805edc1dd9f120caabbfbf49341/Cadbury_MilkPourMaster-compressed.png"
+                alt="Cadbury Dairy Milk milk pour" loading="lazy" />
+        </div>
+
+
+        <footer class="cad-footer">
+            <div class="cad-footer__top">
+                <div class="cad-footer__container">
+                    <div class="cad-footer__brand">
+                        <img src="/image/Mondelez_Logo_White.svg" alt="Mondelez International">
+                    </div>
+
+                    <!-- Social Links -->
+
+                    <ul class="social-links cad-footer__social">
+                        <li>
+                            <a href="https://www.facebook.com/CadburyUK/" target="_blank"
+                                aria-label="Cadbury on Facebook">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/JZ2DrEB2dzVa54lm84S9J/09b5d6efef8bb4ebd95c2bef08f5cdb2/Social_Facebook.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/cadburyuk/" target="_blank"
+                                aria-label="Cadbury on Instagram">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/5GAnl5vMpeeMZdhWqvbljQ/2e17077ee5f7d4cf39518eabb7eb48b3/Social_Instagram.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.tiktok.com/@cadburyuk" target="_blank" aria-label="Cadbury on TikTok">
+                                <img src="https://images.ctfassets.net/pmzhtobns06n/57FipyJjLjAlnu0s8PUzdw/18e9b38e9f00388131efa272442ff21f/Social_Tiktok.svg"
+                                    alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cad-footer__line">
+
+            <div class="cad-footer__bottom">
+                <div class="cad-footer__container cad-footer__bottomRow">
+                    <p class="cad-footer__copy">© 2026 Mondelez United Kingdom</p>
+
+                    <nav class="cad-footer__links" aria-label="Footer links">
+                        <a href="#">TERMS OF USE</a>
+                        <a href="#">PRIVACY NOTICE</a>
+                        <a href="#">COOKIE NOTICE</a>
+                        <a href="#">ACCESSIBILITY</a>
+                        <a href="#">T&Cs</a>
+                        <a href="#">MODERN SLAVERY STATEMENT</a>
+                        <a href="contact.html">CONTACT US</a>
+                    </nav>
+                </div>
+            </div>
+        </footer>
+  <script>
+    // SEARCH
+    const overlay = document.getElementById("searchOverlay");
+    const openBtn = document.getElementById("openSearch");
+    const closeBtn = document.getElementById("closeSearch");
+    const cancelBtn = document.getElementById("cancelSearch");
+
+    function openSearch(){
+      overlay.classList.add("show");
+      overlay.setAttribute("aria-hidden","false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeSearch(){
+      overlay.classList.remove("show");
+      overlay.setAttribute("aria-hidden","true");
+      document.body.style.overflow = "";
+    }
+
+    openBtn.addEventListener("click", openSearch);
+    closeBtn.addEventListener("click", closeSearch);
+    cancelBtn.addEventListener("click", closeSearch);
+    overlay.addEventListener("click", (e) => { if(e.target === overlay) closeSearch(); });
+
+    //  MENU
+    const mobileMenu = document.getElementById("mobileMenu");
+    const openMenu = document.getElementById("openMenu");
+    const closeMenu = document.getElementById("closeMenu");
+    const openSearchMobile = document.getElementById("openSearchMobile");
+
+    function openMobileMenu(){
+      mobileMenu.classList.add("show");
+      mobileMenu.setAttribute("aria-hidden","false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeMobileMenu(){
+      mobileMenu.classList.remove("show");
+      mobileMenu.setAttribute("aria-hidden","true");
+      document.body.style.overflow = "";
+    }
+
+    openMenu.addEventListener("click", openMobileMenu);
+    closeMenu.addEventListener("click", closeMobileMenu);
+
+    openSearchMobile.addEventListener("click", () => {
+      closeMobileMenu();
+      openSearch();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if(e.key === "Escape"){
+        closeMobileMenu();
+        closeSearch();
+      }
+    });
+  </script>
+
+</body>
+</html>

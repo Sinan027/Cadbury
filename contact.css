@@ -1,0 +1,370 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+:root{
+  --purple:#4b148c;
+  --deep:#2d0a4a;
+  --gold:#f5d37b;
+  --white:#ffffff;
+}
+
+/* PAGE BG */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--purple);
+  color: var(--white);
+}
+
+/*  NAVBAR */
+.cad-nav{
+  background: linear-gradient(180deg, rgba(45,10,74,.65), rgba(45,10,74,.15));
+  padding: 26px 0;
+}
+
+.cad-logo{
+  width: 220px;
+  height: auto;
+  display: block;
+}
+
+/* nav links */
+.cad-links{
+  gap: 34px;
+}
+
+.navbar .nav-link{
+  color:#fff;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 10px 0;
+  opacity: .95;
+}
+
+.navbar .nav-link:hover{
+  color: var(--gold);
+}
+
+/* dropdown */
+.dropdown-menu{
+  background:#3c0f73;
+  border:0;
+}
+.dropdown-item{
+  color:#fff;
+  font-weight:700;
+}
+.dropdown-item:hover{
+  background: rgba(245,211,123,.18);
+  color: var(--gold);
+}
+
+/* search button */
+.cad-searchBtn{
+  border:0;
+  background: transparent;
+  color:#fff;
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-size: 14px;
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  cursor: pointer;
+  opacity: .95;
+  white-space: nowrap;
+}
+.cad-searchBtn:hover{ color: var(--gold); }
+
+/* offcanvas */
+.offcanvas{
+  background: #4b148c;
+  color:#fff;
+}
+.offcanvas-title{ color:#fff; }
+
+/* HERO */
+.contact-hero{
+  min-height: calc(100vh - 110px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 80px 20px 60px;
+  text-align:center;
+}
+
+.contact-content{
+  width: min(980px, 100%);
+}
+
+.contact-content h1{
+  color: var(--gold);
+  font-weight: 900;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-size: clamp(44px, 6vw, 86px);
+  margin-bottom: 22px;
+}
+
+.contact-content p{
+  font-size: clamp(16px, 2.2vw, 24px);
+  line-height: 1.55;
+  font-weight: 700;
+  color: rgba(255,255,255,.95);
+}
+
+.link{
+  color:#fff;
+  font-weight: 900;
+  text-decoration: underline;
+}
+.link:hover{ color: var(--gold); }
+
+/*  CARDS SECTION  */
+.contact-cards{
+  background: #d9cde6;
+  padding: 60px 20px 90px;
+}
+
+.contact-cards__wrap{
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  text-align:center;
+}
+
+.contact-cards__text{
+  color: #1c1c1c;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 42px;
+}
+
+/* grid */
+.contact-grid{
+  display:grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+  justify-items:center;
+}
+
+/* card */
+.contact-card{
+  width: 100%;
+  max-width: 230px;
+  background:#fff;
+  border-radius: 18px;
+  padding: 28px 18px;
+  text-decoration:none;
+  box-shadow: 0 10px 22px rgba(0,0,0,.22);
+  border: 2px solid rgba(75,20,140,.25);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.contact-card:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(0,0,0,.26);
+}
+
+.contact-card__icon{
+  height: 78px;
+  display:grid;
+  place-items:center;
+  color: var(--purple);
+  font-weight: 900;
+  font-size: 34px;
+}
+
+.contact-card h3{
+  margin-top: 14px;
+  color: var(--purple);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .10em;
+  line-height: 1.15;
+  font-size: 18px;
+}
+
+/* active purple card */
+.contact-card.is-active{
+  background: var(--purple);
+  border-color: var(--purple);
+}
+.contact-card.is-active .contact-card__icon,
+.contact-card.is-active h3{
+  color:#fff;
+}
+
+   SEARCH OVERLAY
+
+
+.cad-search{
+  position: fixed;
+  inset: 0;
+  background: #4b148c;
+  color: #fff;
+  z-index: 9999;
+  display: none;
+}
+
+/* show state */
+.cad-search.is-open{
+  display: block;
+}
+
+/* TOP BAR */
+.cad-search__top{
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 32px 60px;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+/* LOGO */
+.cad-search__logo{
+  width: 180px;
+  height: auto;
+}
+
+/* INPUT WRAP */
+.cad-search__inputWrap{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 2px solid rgba(255,255,255,.7);
+  padding-bottom: 10px;
+}
+
+.cad-search__inputWrap i{
+  font-size: 20px;
+  opacity: .9;
+}
+
+.cad-search__inputWrap input{
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.cad-search__inputWrap input::placeholder{
+  color: rgba(255,255,255,.75);
+}
+
+/* CLOSE + CANCEL */
+.cad-search__close,
+.cad-search__cancel{
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 900;
+  cursor: pointer;
+  letter-spacing: .12em;
+  font-size: 14px;
+}
+
+.cad-search__close{
+  font-size: 28px;
+  line-height: 1;
+}
+
+.cad-search__close:hover,
+.cad-search__cancel:hover{
+  color: #f5d37b;
+}
+
+/* CONTENT */
+.cad-search__content{
+  text-align: center;
+  margin-top: 90px;
+}
+
+.cad-search__content h3{
+  color: #f5d37b;
+  letter-spacing: .18em;
+  font-weight: 900;
+  margin-bottom: 36px;
+}
+
+/* SEARCH LIST */
+.cad-search__content ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cad-search__content li{
+  margin: 22px 0;
+}
+
+.cad-search__content a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.cad-search__content a:hover{
+  color: #f5d37b;
+}
+
+/* RESPONSIVE
+
+@media (max-width: 992px){
+  .cad-search__top{
+    padding: 26px 32px;
+    gap: 20px;
+  }
+
+  .cad-search__logo{
+    width: 150px;
+  }
+
+  .cad-search__inputWrap input{
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px){
+  .cad-search__top{
+    flex-wrap: wrap;
+    padding: 22px 20px;
+  }
+
+  .cad-search__logo{
+    width: 140px;
+  }
+
+  .cad-search__cancel{
+    display: none;
+  }
+
+  .cad-search__content{
+    margin-top: 60px;
+  }
+
+  .cad-search__content a{
+    font-size: 20px;
+  }
+}
+
+
+/*  RESPONSIVE */
+@media (max-width: 992px){
+  .cad-logo{ width: 190px; }
+  .contact-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .contact-card{ max-width: 260px; }
+}
+
+@media (max-width: 520px){
+  .contact-grid{ grid-template-columns: 1fr; }
+  .contact-card{ max-width: 340px; }
+}
